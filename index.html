@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LivePDF: PDF brochures in 3D</title>
+<meta name="description" content="LivePDF turns the PDF you send customers into one they can turn, open and walk through. For homes, hotels, venues, machines and furniture. Try a real sample file.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#083f45">
+<meta property="og:title" content="Your PDF brochure, in 3D"><meta property="og:description" content="Send us the PDF you use now. Get back one people can turn, open and walk through."><meta property="og:type" content="website"><meta property="og:url" content="https://livepdf-website.vercel.app/"><meta property="og:image" content="https://livepdf-website.vercel.app/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Two apartment towers beside a river, from the sample LivePDF"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://livepdf-website.vercel.app/">
+<link rel="icon" href="logo/app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="modulepreload" href="js/main.js">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="#main" aria-label="LivePDF, top of page"><img src="logo/logo-on-dark.svg" alt="LivePDF" width="150" height="32"></a>
+<nav aria-label="Main"><a href="#pdf">The PDF</a><a href="#live">Live sample</a><a href="#things">Not only buildings</a><a href="#who">Who it is for</a><a href="#how">How it works</a></nav><a class="btn white" href="#start">Send us your PDF</a></header>
+<main id="main">
+
+<section class="hero">
+<div class="htext"><h1>Your PDF brochure, in&nbsp;3D</h1>
+<p>Send us the PDF you use now. We build what is in it as a 3D model and give you back a PDF people can turn, open and walk through. It opens in Edge or Chrome, which most computers already have. Phones get a tap version.</p>
+<div class="row"><a class="btn red" href="#pdf">Try the PDF</a><a class="btn line" id="herodl" href="pdf/tamarind-court-livepdf.pdf" download>Download it, <span>19 MB</span></a></div></div>
+<div class="doc" id="herodoc" data-state="flat">
+<div class="dbar"><b>Tamarind Court.pdf</b><div class="sw2" role="group" aria-label="Compare"><button type="button" data-v="flat" aria-pressed="true">The PDF you send</button><button type="button" data-v="live" aria-pressed="false">The PDF you get</button></div></div>
+<div class="dpage"><div class="dlive" id="herolive"><canvas id="herocanvas" role="img" aria-label="Two apartment towers beside a river. Drag to turn them."></canvas><span class="glass hint">Drag it</span></div>
+<div class="dflat" id="heroflat"><div class="old"><p class="oh">TAMARIND COURT</p><p class="os">Typical floor plan, Tower B, floors 1 to 18</p><div class="ocols"><div id="oldplan"></div><div><p>Tamarind Court is a residential development of two towers with 160 homes, a swimming pool, a basketball court and landscaped gardens.</p><table><tr><th>Room</th><th>Size (m)</th></tr><tr><td>Living and dining</td><td>5.2 x 6.4</td></tr><tr><td>Kitchen</td><td>3.2 x 2.6</td></tr><tr><td>Bedroom 1</td><td>3.6 x 4.2</td></tr><tr><td>Bedroom 2</td><td>3.2 x 4.2</td></tr><tr><td>Study</td><td>4.4 x 3.6</td></tr><tr><td>Balcony</td><td>5.2 x 1.8</td></tr></table><p>Artist's impression available on request. Dimensions are approximate.</p></div></div><p class="of">Page 14 of 36</p></div></div></div>
+</div>
+</section>
+
+<section class="band" id="pdf"><div class="wrap two"><div><h2>This is the file itself</h2></div><p id="pdfsay">The sample below opens in your browser's own PDF reader. It is not a video and not a web page. Move the mouse over the towers and they turn, because the file is answering you.</p></div>
+<div class="wrap"><div class="which" id="which" role="group" aria-label="Which version of the PDF"><button type="button" data-w="desk" aria-pressed="true">On a computer</button><button type="button" data-w="tap" aria-pressed="false">On a phone</button></div>
+<div id="vdesk"><div class="reader" id="deskpdf"><div class="rbar"><b>tamarind-court-livepdf.pdf</b><a class="rdl end" href="pdf/tamarind-court-livepdf.pdf" target="_blank" rel="noopener">Open in its own tab</a><a class="rdl" href="pdf/tamarind-court-livepdf.pdf" download>Download, <span data-dmb>19 MB</span></a></div>
+<div class="sheet live"><img src="img/pdf-live.webp" alt="First page of the interactive PDF: two towers and four buttons" width="1600" height="900"><button type="button" class="btn red" id="openpdf">Open the PDF here</button></div></div>
+<h3>What to try in it</h3><dl class="does">
+<div><dt>Towers</dt><dd>Move across to turn them. Switch to evening, or colour every home by what is available.</dd></div>
+<div><dt>Floors</dt><dd>Run up a tower. Each floor lights up and lists its four homes. Click it to lift the roof off.</dd></div>
+<div><dt>All homes</dt><dd>Filter 160 homes by status, corner and height. The grid and the count change as you click.</dd></div>
+<div><dt>One home</dt><dd>Move over the plan to see each room and its size, in metres or feet.</dd></div>
+<div><dt>Inside</dt><dd>Stand in seven rooms and look all the way round. Walk through the doors.</dd></div>
+<div><dt>Views</dt><dd>See what the window shows from floor 2, 6, 10, 14 or 18, by day and in the evening.</dd></div>
+<div><dt>Map</dt><dd>Point at a school or the metro to see how far it is on foot.</dd></div>
+<div><dt>Shortlist</dt><dd>Keep three homes, type a note on each, then print the page or save the file.</dd></div></dl></div>
+<div id="vtap" hidden><p class="vnote">PDF readers on phones do not run the scripts that make the other file move. So we make a second one where each tap opens the page that shows what you tapped. It has <span data-pages>300</span> pages and <span data-links>3,000</span> links.</p><div class="tries" id="pdftry" role="group" aria-label="Pages to open"><button type="button" data-k="turn|0">Turn the site</button><button type="button" data-k="tower|B">Choose a floor</button><button type="button" data-k="floor|B|12">Open floor 12</button><button type="button" data-k="home|B-1201">See home B-1201</button><button type="button" data-k="room|living|0">Stand in the living room</button><button type="button" data-k="am|pool|0">Go to the pool</button></div>
+<div class="reader" id="reader"></div></div></div>
+<div class="wrap split"><div><h3>What you get</h3><p>Two PDFs and a live page, all made from one 3D model. The PDFs are for sending, saving and showing where there is no signal. The live page is for sharing as a link.</p></div>
+<div class="tw"><table class="cmp"><thead><tr><th></th><th scope="col">PDF for computers</th><th scope="col">PDF for phones</th><th scope="col">Live page</th></tr></thead><tbody>
+<tr><th scope="row">Turn the building</th><td>Move the mouse</td><td>Tap, in 20 steps</td><td>Drag, smoothly</td></tr>
+<tr><th scope="row">Open a floor, pick a home</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Look around a room</th><td>All the way round</td><td>In 6 directions</td><td>All the way round</td></tr>
+<tr><th scope="row">Type notes and keep a shortlist</th><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Availability</th><td>As on the day it was made</td><td>As on the day it was made</td><td>Changes as you sell</td></tr>
+<tr><th scope="row">Works with no connection</th><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Opens in</th><td>Edge and Chrome</td><td>Readers that follow links</td><td>Any browser</td></tr></tbody></table></div></div></section>
+
+<section class="live" id="live"><div class="wrap two"><h2>Check the place, the floor and the room</h2><p>The live page for the same development. Start with a question a buyer would ask, or just pick a home.</p></div>
+<div class="wrap"><div class="tries dark" id="tries" role="group" aria-label="Things to try"><button type="button" data-go="map">How far is the metro?</button><button type="button" data-go="home:B-1201">Is B-1201 still free?</button><button type="button" data-go="floor:B-12">What is on floor 12?</button><button type="button" data-go="plan:B-1201">Will my sofa fit?</button><button type="button" data-go="room:balcony">What is the view like?</button><button type="button" data-go="amenity:pool">Show me the pool</button></div></div>
+<div class="court" id="court"></div></section>
+
+<section class="band" id="things"><div class="wrap two"><h2>Not only buildings</h2><p>If it has an inside, a size or a choice to make, it can be opened. These three started as a parts list, a fabric catalogue and a seating plan.</p></div>
+<div class="wrap thing" id="pump"></div><div class="wrap thing rev" id="sofa"></div><div class="wrap thing" id="hall"></div></section>
+
+<section class="band tint" id="who"><div class="wrap"><h2>Who it is for</h2><div class="tw"><table class="who"><thead><tr><th scope="col">You sell or run</th><th scope="col">Your PDF today</th><th scope="col">What people can do in a LivePDF</th></tr></thead><tbody>
+<tr><th scope="row">Homes and offices</th><td>Plans, renders and a price list</td><td>Turn the building, open their floor, check what is free, stand on the balcony</td></tr>
+<tr><th scope="row">Hotels and resorts</th><td>Room types and a site map</td><td>Walk from the lobby to the room and look out of its window</td></tr>
+<tr><th scope="row">Theatres and stadiums</th><td>A seating plan</td><td>Sit in the seat before they pay for it</td></tr>
+<tr><th scope="row">Machines and equipment</th><td>A manual and a parts list</td><td>Take the machine apart and tap the part they need</td></tr>
+<tr><th scope="row">Furniture and kitchens</th><td>A catalogue</td><td>Change the size and the fabric, then see it from the back</td></tr>
+<tr><th scope="row">Schools and hospitals</th><td>A map with a legend</td><td>Follow the route from the gate to the right door</td></tr>
+<tr><th scope="row">Exhibitions and museums</th><td>A hall plan and a guide</td><td>Find a stand, or see a room before the visit</td></tr>
+<tr><th scope="row">Land and plots</th><td>A layout drawing</td><td>Tap a plot for its size, its slope and its view</td></tr></tbody></table></div></div></section>
+
+<section class="band" id="how"><div class="wrap"><h2>How it works</h2><ol class="steps">
+<li><h3>You send the PDF</h3><p>An old brochure is enough to begin. Drawings or a CAD file make the result more exact.</p></li>
+<li><h3>We build the model</h3><p>Shape first, in plain grey, so you can check sizes. Then real materials, furniture, light and surroundings.</p></li>
+<li><h3>You check it</h3><p>You open a draft and mark what is wrong. Nothing goes out until you say it is right.</p></li>
+<li><h3>You get the files</h3><p>Both PDFs, the live page, a QR code for print, and every picture at full size.</p></li></ol>
+<div class="made"><div><h3>What we can put in one</h3><ul><li>Views from every side, by day and at dusk</li><li>A cut-away of any floor or part</li><li>Rooms you can look around</li><li>Plans with sizes, linked to the rooms</li><li>A list of what is available, sold or in stock</li><li>A map with schools, transport and distances</li><li>Colours, materials and sizes to choose from</li><li>A gallery for the pictures you already have</li></ul></div>
+<div><h3>What we can start from</h3><ul><li>The PDF on its own</li><li>Floor plans and elevations, on paper or as DWG</li><li>Building models from Revit, SketchUp or IFC</li><li>Machine models as STEP</li><li>Photographs, swatches and samples</li><li>Your list of homes, parts or products, as a spreadsheet</li></ul></div></div></div></section>
+
+<section class="band deep" id="questions"><div class="wrap split"><h2>Questions</h2><div class="qs">
+<details open><summary>Which PDF readers does it work in?</summary><p>The computer version moves in Edge and Chrome, because both can run the small scripts inside a PDF. In a reader that does not, the first page says so. The phone version needs no scripts, only a reader that follows links inside a file. Some messaging apps show a quick preview that ignores links, so there people need to open the file properly or use the live page.</p></details>
+<details><summary>Is there a 3D model inside the PDF?</summary><p>No. The format allows it, but browsers show an empty box. We photograph the model from every side in advance and the file shows the right picture for where your mouse is. That is why it looks like a render and not like a game.</p></details>
+<details><summary>How big is the file?</summary><p>The computer version of this sample is <span data-dmb>19 MB</span> and the phone version is <span data-mb>13 MB</span>. We can make a lighter version for email with fewer angles.</p></details>
+<details><summary>What if something changes after we send it?</summary><p>The live page changes straight away. The PDF is a copy from the day it was made, so we make you a fresh one, and every page can link to the live version.</p></details>
+<details><summary>Does the live page need a powerful phone?</summary><p>No. The pictures are made in advance, so the phone only has to show them. It also works in browsers where 3D is switched off.</p></details>
+<details><summary>Is Tamarind Court a real place?</summary><p>No. The development, its homes and the places on its map are invented for this sample. So are the pump, the sofa and the hall.</p></details></div></div></section>
+
+<section class="band" id="start"><div class="wrap split"><div><h2>Send us your PDF</h2><p>Four answers are enough for us to tell you what is possible and what it would take.</p></div>
+<div><form id="brief"><label>What is in the PDF?<select name="what" required><option>A building or homes</option><option>A hotel or resort</option><option>A venue with seats</option><option>A machine or equipment</option><option>Furniture or a product range</option><option>A site, campus or plots</option><option>Something else</option></select></label>
+<label>What should people be able to do in it?<textarea name="does" rows="3" placeholder="For example: pick a floor and see which homes are free"></textarea></label>
+<label>Link to the PDF <small>Optional</small><input name="link" type="url" placeholder="https://"></label>
+<fieldset><legend>Do you also have</legend><label class="chk"><input type="checkbox" name="have" value="floor plans or drawings"> Drawings</label><label class="chk"><input type="checkbox" name="have" value="a 3D or CAD model"> A CAD model</label><label class="chk"><input type="checkbox" name="have" value="photographs"> Photographs</label></fieldset>
+<label>Your name and how to reach you<input name="name" required autocomplete="off"></label><button class="btn red">Write my brief</button></form>
+<div id="briefout" hidden><h3>Your brief</h3><pre></pre><div class="row"><button type="button" class="btn">Copy the brief</button><a class="btn line2" hidden>Send it by email</a></div></div></div></div></section>
+</main>
+<footer><div class="wrap"><img src="logo/logo-on-dark.svg" alt="LivePDF" width="150" height="32"><nav aria-label="Footer"><a href="#pdf">The PDF</a><a href="#live">Live sample</a><a href="#things">Not only buildings</a><a href="brand.html">Logo and colours</a><a href="#start">Send us your PDF</a></nav><p>Some furniture, plants and surfaces in the samples are scans from Poly Haven, shared under CC0.</p></div></footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
